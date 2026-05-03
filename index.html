@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Колючий - территория мужских стрижек." />
+    <title>Колючий</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=06b8cb35-714f-4ce4-b10b-fee6b0fa85d1&lang=ru_RU"></script>
+  </head>
+  <body>
+    <main class="taplink-page">
+      <header class="hero" aria-label="Колючий">
+        <img class="logo" src="./logo.jpg" alt="Колючий" />
+      </header>
+
+      <nav class="link-stack" aria-label="Основные действия">
+        <a class="tap-button tap-button-light" href="https://n1026585.yclients.com/select-city/12/select-branch?previousStepUrl=%2Fcompany%2F949975%2Fmenu%3Fo%3D&o=">
+          Запись
+        </a>
+        <a class="tap-button tap-button-accent" href="https://t.me/cutmeshop">
+          Колючий Shop
+        </a>
+      </nav>
+
+      <section class="work-card" aria-label="Работы">
+        <div class="image-carousel" data-carousel>
+          <a class="carousel-panel is-active" href="https://instagram.com/cutme.hrct?igshid=MTk0NTkyODZkYg==">
+            <img src="./1.jpg" alt="Работа Колючий 1" />
+            <span>Открыть</span>
+          </a>
+          <a class="carousel-panel" href="https://instagram.com/cutme.hrct?igshid=MTk0NTkyODZkYg==">
+            <img src="./2.jpg" alt="Работа Колючий 2" />
+            <span>Открыть</span>
+          </a>
+          <a class="carousel-panel" href="https://instagram.com/cutme.hrct?igshid=MTk0NTkyODZkYg==">
+            <img src="./3.jpg" alt="Работа Колючий 3" />
+            <span>Открыть</span>
+          </a>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="team-card" aria-label="Команда">
+        <div class="team-carousel" data-carousel>
+          <article class="carousel-panel is-active">
+            <img src="./4.jpg" alt="Александра" />
+            <div class="caption">
+              <h2>Александра</h2>
+              <p>Мужской мастер</p>
+            </div>
+          </article>
+          <article class="carousel-panel">
+            <img src="./5.jpg" alt="Николос" />
+            <div class="caption">
+              <h2>Николос</h2>
+              <p>Мужской мастер</p>
+            </div>
+          </article>
+          <article class="carousel-panel">
+            <img src="./1.jpg" alt="Екатерина" />
+            <div class="caption">
+              <h2>Екатерина</h2>
+              <p>Женский мастер</p>
+            </div>
+          </article>
+          <article class="carousel-panel">
+            <img src="./2.jpg" alt="Руслан" />
+            <div class="caption">
+              <h2>Руслан</h2>
+              <p>Мужской мастер</p>
+            </div>
+          </article>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="link-stack contacts" aria-label="Контакты">
+        <a class="tap-button tap-button-icon" href="tel:+79889495050">
+          <span class="icon" aria-hidden="true">☎</span>
+          <span>Связаться с нами</span>
+        </a>
+        <a class="tap-button tap-button-icon" href="https://api.whatsapp.com/send?phone=79889495050&text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%B1%D0%BB%D0%B8%D0%B6%D0%B0%D0%B9%D1%88%D0%B5%D0%B5%20%D0%BE%D0%BA%D0%BE%D1%88%D0%BA%D0%BE%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83">
+          <span class="icon" aria-hidden="true">◌</span>
+          <span>Написать в WhatsApp</span>
+        </a>
+        <a class="tap-button tap-button-icon" href="https://api.whatsapp.com/send?phone=79381003490">
+          <span class="icon" aria-hidden="true">◌</span>
+          <span>Стать частью команды</span>
+        </a>
+      </section>
+
+      <section class="map-section" aria-label="Адреса">
+        <div id="yandex-map" class="yandex-map"></div>
+        <a class="tap-button tap-button-icon map-link" href="https://yandex.ru/maps/?ll=39.723126%2C47.224338&z=16">
+          <span class="pin" aria-hidden="true">⌖</span>
+          <span>47.224338, 39.723126</span>
+        </a>
+        <a class="tap-button tap-button-icon map-link" href="https://yandex.ru/maps/?ll=39.729485%2C47.226894&z=16">
+          <span class="pin" aria-hidden="true">⌖</span>
+          <span>47.226894, 39.729485</span>
+        </a>
+      </section>
+
+      <section class="link-stack reviews" aria-label="Отзывы">
+        <a class="tap-button tap-button-icon" href="https://yandex.ru/maps/-/CDUTU2ok">
+          <span class="icon" aria-hidden="true">▢</span>
+          <span>Отзывы на Яндекс.Картах</span>
+        </a>
+        <a class="tap-button tap-button-icon" href="https://go.2gis.com/icwnp">
+          <span class="icon" aria-hidden="true">▢</span>
+          <span>Отзывы 2GIS</span>
+        </a>
+      </section>
+
+      <footer class="footer">Колючий</footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
